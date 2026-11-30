@@ -1,9 +1,9 @@
 {
   "stats": {
-    "stars": 2892,
-    "lastYear": 29015,
+    "stars": 2894,
+    "lastYear": 29122,
     "year": 2026,
-    "commits": 26407,
+    "commits": 26543,
     "prs": 1323,
     "repos": 623,
     "accounts": 7,
@@ -12,12 +12,12 @@
   "owners": [
     {
       "login": "tomatophp",
-      "stars": 2451,
+      "stars": 2450,
       "repos": 180
     },
     {
       "login": "fadymondy",
-      "stars": 305,
+      "stars": 307,
       "repos": 58
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "login": "togo-framework",
-      "stars": 9,
+      "stars": 10,
       "repos": 244
     },
     {
@@ -81,8 +81,8 @@
     }
   ],
   "streak": {
-    "total": 41456,
-    "current": 13,
+    "total": 41592,
+    "current": 14,
     "longest": 37
   }
 }
