@@ -1,10 +1,10 @@
 {
   "stats": {
-    "stars": 2904,
-    "lastYear": 29467,
+    "stars": 2907,
+    "lastYear": 29792,
     "year": 2026,
-    "commits": 27032,
-    "prs": 1323,
+    "commits": 27356,
+    "prs": 1324,
     "repos": 623,
     "accounts": 7,
     "followers": 261
@@ -12,7 +12,7 @@
   "owners": [
     {
       "login": "tomatophp",
-      "stars": 2451,
+      "stars": 2452,
       "repos": 180
     },
     {
@@ -22,12 +22,12 @@
     },
     {
       "login": "laravilt",
-      "stars": 119,
+      "stars": 120,
       "repos": 18
     },
     {
       "login": "togo-framework",
-      "stars": 11,
+      "stars": 12,
       "repos": 244
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "Go",
-      "size": 26400618
+      "size": 26412804
     },
     {
       "name": "PHP",
@@ -81,8 +81,8 @@
     }
   ],
   "streak": {
-    "total": 42077,
-    "current": 21,
+    "total": 42403,
+    "current": 22,
     "longest": 37
   }
 }
