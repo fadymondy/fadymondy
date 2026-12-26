@@ -1,13 +1,13 @@
 {
   "stats": {
     "stars": 2910,
-    "lastYear": 32754,
+    "lastYear": 33228,
     "year": 2026,
-    "commits": 30753,
-    "prs": 1333,
+    "commits": 31221,
+    "prs": 1339,
     "repos": 623,
     "accounts": 7,
-    "followers": 262
+    "followers": 263
   },
   "owners": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "Go",
-      "size": 26725741
+      "size": 26769569
     },
     {
       "name": "PHP",
@@ -73,7 +73,7 @@
     },
     {
       "name": "PLpgSQL",
-      "size": 658207
+      "size": 667726
     },
     {
       "name": "Rust",
@@ -81,8 +81,8 @@
     }
   ],
   "streak": {
-    "total": 45802,
-    "current": 39,
-    "longest": 39
+    "total": 46276,
+    "current": 40,
+    "longest": 40
   }
 }
